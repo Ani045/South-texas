@@ -73,7 +73,7 @@ const AboutTMSSection = () => {
           <div className="relative">
             <div className="relative rounded-2xl overflow-hidden shadow-lg">
               <img
-                src={brainImage}
+                src="public/f4e39fd942.jpg"
                 alt="Brain with magnetic pulses illustration"
                 className="w-full h-auto object-cover"
               />
